@@ -1,0 +1,22 @@
+TabModifier is A simple tab manager plugin based on SpongeAPI 7 & Luckperms
+
+- Commands
+
+`/tab - show basic information of the plugin`
+
+`/tab reload - reload config & TAB list`
+
+- Permissions
+
+`tabmodifier.use - permission to use /tab command`
+
+`tabmodifier.reload - permission to use /tab reload command`
+
+- BE AWARE
+
+TabModifier DOES NOT handle prefix & suffix itself, you may only set prefix & suffix through luckperms
+
+- Screenshot
+
+image::https://forums-cdn.spongepowered.org/uploads/default/original/3X/1/8/18bc923b98e6af3909c522a0f54d5157c4dc44b5.png[TabModifier screenshot]
+
